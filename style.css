@@ -1,0 +1,115 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@700;900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Nunito', sans-serif;
+    user-select: none;
+}
+
+body {
+    background-color: #1a1a24;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.game-container {
+    background: linear-gradient(145deg, #2a2a35, #1e1e28);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    border: 2px solid #8a2be2;
+}
+
+.header-panel {
+    display: flex;
+    justify-content: space-between;
+    background-color: #111118;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    font-weight: 900;
+}
+
+.score-box span:last-child { color: #ffd700; }
+.time-box span:last-child { color: #ff4d4d; }
+
+h1 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #ffb3e6;
+}
+
+.instructions {
+    background-color: rgba(138, 43, 226, 0.15);
+    border: 1px solid #8a2be2;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 20px;
+    font-size: 0.85rem;
+    line-height: 1.3;
+    color: #d0d0e0;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr); 
+    gap: 10px; 
+    margin-bottom: 25px;
+}
+
+.hole {
+    background-color: #3a3a4a;
+    border-radius: 15px;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.5rem; 
+    cursor: pointer;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+    transition: transform 0.1s;
+}
+
+.hole:active { transform: scale(0.95); }
+
+.hole.active {
+    background-color: #4a4a5a;
+    box-shadow: 0 0 15px #8a2be2;
+}
+
+.btn {
+    background-color: #8a2be2;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.3s;
+}
+
+.btn:hover { background-color: #9b42e2; }
+
+.hidden { display: none !important; }
+
+#game-over {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px; 
+}
+
+#game-over h2 { color: #ffb3e6; }
+#final-message { font-size: 1.05rem; line-height: 1.4; }

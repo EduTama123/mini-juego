@@ -1,0 +1,51 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atrapa a Yoosung</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <div class="header-panel">
+            <div class="score-box">
+                <span>Puntos:</span>
+                <span id="score">0</span>
+            </div>
+            <div class="time-box">
+                <span>Tiempo:</span>
+                <span id="time">30</span>s
+            </div>
+        </div>
+
+        <h1>Atrapa los gustos de Yoosung</h1>
+        
+        <div class="instructions">
+            <p>¡Presiona los gustos de Yoosung (🎮 🐱 🍰) para ganar puntos!. Evita las cosas que no le gusten (📚 🚬 ☹️).</p>
+        </div>
+
+        <div class="grid-container">
+            <div class="hole" id="hole-0"></div>
+            <div class="hole" id="hole-1"></div>
+            <div class="hole" id="hole-2"></div>
+            <div class="hole" id="hole-3"></div>
+            <div class="hole" id="hole-4"></div>
+            <div class="hole" id="hole-5"></div>
+            <div class="hole" id="hole-6"></div>
+            <div class="hole" id="hole-7"></div>
+            <div class="hole" id="hole-8"></div>
+        </div>
+
+        <button id="start-btn" class="btn">¡Empezar Juego!</button>
+        
+        <div id="game-over" class="hidden">
+            <h2>¡Juego Terminado!</h2>
+            <p id="final-message"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
